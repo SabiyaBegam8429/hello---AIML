@@ -1,3 +1,3 @@
 # hello---AIML
 EOC
-hi
+welcome
